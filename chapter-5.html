@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Глава 5 · Решение КДН — Постановление № 1055</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .scheme-page { --accent: var(--c4); --accent-soft: var(--c4-soft); }
+  .chapter-num { color: var(--accent); }
+
+  .panel {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { font-family: var(--font-serif); font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+  .panel .sub { font-size: 12.5px; color: var(--ink-muted); margin: 0 0 16px; }
+
+  .stage-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .stage {
+    background: var(--bg);
+    border: 1.5px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px;
+  }
+  .stage .num { background: var(--accent); color: white; display: inline-block; padding: 2px 8px; border-radius: 100px; font-size: 11px; font-weight: 700; margin-bottom: 6px; }
+  .stage h4 { font-family: var(--font-serif); font-size: 13.5px; margin: 4px 0; line-height: 1.2; }
+  .stage p { margin: 0; font-size: 11.5px; color: var(--ink-soft); line-height: 1.4; }
+  .stage .t { display: inline-block; margin-top: 6px; background: var(--accent-soft); color: var(--accent); padding: 2px 7px; border-radius: 3px; font-size: 10.5px; font-weight: 700; }
+
+  .two-decision { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+  .dec-card { border-radius: 6px; padding: 14px; border: 1.5px solid var(--accent); }
+  .dec-card.yes { background: var(--accent-soft); }
+  .dec-card.no { background: var(--bg); }
+  .dec-card h4 { font-family: var(--font-serif); font-size: 14px; margin: 0 0 6px; }
+  .dec-card p { margin: 0; font-size: 12px; color: var(--ink-soft); line-height: 1.45; }
+  .dec-card ul { margin: 6px 0 0; padding-left: 18px; font-size: 12px; color: var(--ink-soft); }
+
+  .quarter-block {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+  }
+  .qbox {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+    padding: 12px 14px;
+    font-size: 12.5px; color: var(--ink-soft); line-height: 1.45;
+  }
+  .qbox b { color: var(--ink); }
+  .qbox .pill { display: inline-block; background: var(--accent); color: white; padding: 2px 8px; border-radius: 100px; font-size: 10.5px; font-weight: 700; margin-bottom: 4px; }
+
+  .decision-tree { margin-top: 6px; }
+  .three-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .tcol { border-radius: 6px; padding: 14px; border: 1.5px solid var(--accent); background: var(--bg); border-top: 6px solid var(--accent); }
+  .tcol h4 { font-family: var(--font-serif); font-size: 14px; margin: 0 0 6px; }
+  .tcol p { margin: 0; font-size: 12px; color: var(--ink-soft); }
+
+  .grounds {
+    margin-top: 14px;
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 14px 18px;
+  }
+  .grounds h4 { font-family: var(--font-serif); font-size: 14px; margin: 0 0 6px; color: var(--accent); }
+  .grounds ul { margin: 0; padding-left: 20px; column-count: 2; column-gap: 28px; font-size: 12.5px; line-height: 1.5; color: var(--ink); }
+  .grounds ul li { padding: 2px 0; break-inside: avoid; }
+
+  .move-strip {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 22px;
+    align-items: center;
+    margin-top: 8px;
+  }
+  .move-strip h4 { font-family: var(--font-serif); font-size: 14px; margin: 0 0 4px; color: var(--accent); }
+  .move-strip p { margin: 0; font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; }
+  .move-strip .deadline-big { background: var(--accent); color: white; padding: 8px 12px; border-radius: 6px; text-align: center; font-weight: 700; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Постановление СМ РБ № 1055<small>Опорные схемы · 30.12.2024</small></div>
+  <nav>
+    <a href="index.html">Содержание</a>
+    <a href="chapter-2.html">Гл. 2</a>
+    <a href="chapter-3.html">Гл. 3</a>
+    <a href="chapter-4.html">Гл. 4</a>
+    <a href="chapter-5.html" class="active">Гл. 5</a>
+    <a href="chapter-6.html">Гл. 6</a>
+    <a href="chapter-7.html">Гл. 7</a>
+    <a href="chapter-8.html">Гл. 8</a>
+  </nav>
+</header>
+
+<main class="scheme-page" id="scheme">
+  <header class="chapter-head">
+    <div class="chapter-num">5</div>
+    <div class="chapter-meta">
+      <div class="chapter-eyebrow">Глава 5 · стр. 9–10 · пп. 16–20</div>
+      <h1 class="chapter-title">Решение КДН о наличии критериев СОП, контроль и прекращение исполнения</h1>
+      <p class="chapter-sub">Порядок принятия решения комиссией по делам несовершеннолетних, ежеквартальный контроль и основания прекращения.</p>
+    </div>
+  </header>
+
+  <div class="panel">
+    <h2>1. Рассмотрение материалов в КДН <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 16)</span></h2>
+    <p class="sub">Срок: 15 календарных дней со дня поступления материалов. Родители уведомляются о дате и времени заседания письменно или электронно.</p>
+
+    <div class="stage-row">
+      <div class="stage">
+        <span class="num">1</span>
+        <h4>Поступление материалов в КДН</h4>
+        <p>Из учреждения образования / СПЦ — пакет по п. 14.</p>
+        <span class="t">старт срока</span>
+      </div>
+      <div class="stage">
+        <span class="num">2</span>
+        <h4>Проверка комплектности</h4>
+        <p>При неполном пакете или отсутствии достаточных сведений — возврат на доработку.</p>
+        <span class="t">≤ 3 раб. дня · возврат</span>
+      </div>
+      <div class="stage">
+        <span class="num">3</span>
+        <h4>Уведомление родителей</h4>
+        <p>В обязательном порядке письменно или электронно — о дате и времени заседания.</p>
+        <span class="t">обязательно</span>
+      </div>
+      <div class="stage">
+        <span class="num">4</span>
+        <h4>Заседание КДН → одно из 2 решений</h4>
+        <p>По результатам рассмотрения материалов.</p>
+        <span class="t">≤ 15 кал. дней</span>
+      </div>
+    </div>
+
+    <div class="two-decision">
+      <div class="dec-card yes">
+        <h4>✓ Признать наличие критериев СОП</h4>
+        <p>С определением мероприятий по устранению критериев и показателей СОП — обязательных для исполнения родителями и организациями п. 4.</p>
+        <ul>
+          <li>Направляется родителям и ответственным организациям ≤ 3 раб. дня (п. 17)</li>
+        </ul>
+      </div>
+      <div class="dec-card no">
+        <h4>✗ Отказать в признании</h4>
+        <p>С указанием причин отказа и рекомендаций учреждению образования / СПЦ по дальнейшей работе с семьёй.</p>
+        <ul>
+          <li>Направляется учреждению образования / СПЦ ≤ 3 раб. дня (п. 17)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>2. Перемена места жительства семьи <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 18)</span></h2>
+    <p class="sub">Если семья с признанием СОП меняет место жительства — материалы и контроль передаются по новому адресу.</p>
+
+    <div class="move-strip">
+      <div class="deadline-big">в течение<br>3 раб. дней</div>
+      <div>
+        <h4>Учреждение образования / СПЦ</h4>
+        <p>Информирует КДН по прежнему и по новому месту жительства; направляет в новую КДН решение о признании наличия критериев СОП и мероприятия — для проведения социального расследования по новому месту жительства и принятия решений (п. 16, ч. 4).</p>
+      </div>
+    </div>
+    <div class="move-strip" style="margin-top: 10px;">
+      <div class="deadline-big">≤ 3 раб. дня<br>с принятия мер</div>
+      <div>
+        <h4>КДН по новому месту жительства → КДН по прежнему</h4>
+        <p>Информирует о принятых мерах для внесения сведений о выбывшем ребёнке (детях).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>3. Контроль исполнения решения <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 19)</span></h2>
+    <p class="sub">КДН рассматривает исполнение решения о признании наличия критериев СОП — не реже одного раза в квартал.</p>
+
+    <div class="quarter-block">
+      <div class="qbox">
+        <span class="pill">≤ 10 раб. дней до заседания</span>
+        <p><b>Уведомления:</b> направляются ответственным организациям и родителям о дате и времени заседания КДН.</p>
+      </div>
+      <div class="qbox">
+        <span class="pill">≤ 5 раб. дней до заседания</span>
+        <p><b>Доклады:</b> ответственные организации информируют КДН о ходе выполнения мероприятий по устранению критериев СОП.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-bottom: 0;">
+    <h2>4. Решения по итогам контроля <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 20)</span></h2>
+    <p class="sub">КДН по результатам анализа исполнения принимает одно из трёх решений.</p>
+
+    <div class="decision-tree">
+      <div class="three-cols">
+        <div class="tcol">
+          <h4>Продолжение исполнения</h4>
+          <p>Продолжить мероприятия по устранению критериев СОП — при необходимости с дополнительными мероприятиями, сроками их реализации и ответственными исполнителями.</p>
+        </div>
+        <div class="tcol">
+          <h4>Отобрание ребёнка</h4>
+          <p>Решение по форме согласно приложению 1 к Положению. Подробнее — глава 6.</p>
+        </div>
+        <div class="tcol">
+          <h4>Прекращение исполнения</h4>
+          <p>Прекратить исполнение решения о признании наличия критериев СОП. Основания — ниже.</p>
+        </div>
+      </div>
+
+      <div class="grounds">
+        <h4>Основания для прекращения исполнения (п. 20, ч. 2)</h4>
+        <ul>
+          <li>Устранение критериев и показателей СОП</li>
+          <li>Достижение ребёнком возраста 18 лет</li>
+          <li>Избрание для ребёнка меры пресечения в виде заключения под стражу; осуждение к аресту или лишению свободы на определённый срок</li>
+          <li>Зачисление в специальное воспитательное учреждение (приговор с применением принудительных мер воспитательного характера или решение суда)</li>
+          <li>Смерть ребёнка, объявление его умершим, признание безвестно отсутствующим, эмансипация</li>
+          <li>Смерть единственного родителя, заключение его под стражу, осуждение к аресту/лишению свободы, объявление умершим, признание безвестно отсутствующим</li>
+          <li>Изменение места жительства семьи (места жительства родителей с ребёнком)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>← <a href="chapter-4.html">Глава 4</a></div>
+  <div><a href="chapter-6.html">Глава 6 · Отобрание ребёнка →</a></div>
+</footer>
+
+</body>
+</html>

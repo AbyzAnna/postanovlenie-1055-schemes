@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Глава 2 · Деятельность организаций — Постановление № 1055</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .scheme-page { --accent: var(--c1); --accent-soft: var(--c1-soft); }
+  .chapter-num { color: var(--accent); }
+
+  .activities {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin: 24px 0 36px;
+  }
+  .activity {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    line-height: 1.3;
+    font-weight: 500;
+  }
+  .activity .step {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    opacity: 0.7;
+    margin-bottom: 4px;
+  }
+
+  /* Mind map */
+  .mindmap {
+    position: relative;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 36px;
+    overflow: hidden;
+  }
+  .mindmap-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+  }
+  .mindmap-header h2 {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .mindmap-header .count {
+    font-size: 12px;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .mind-grid {
+    display: grid;
+    grid-template-columns: 1fr 240px 1fr;
+    gap: 24px;
+    margin-top: 20px;
+    align-items: stretch;
+  }
+  .mind-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .mind-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .center-node {
+    background: var(--accent);
+    color: white;
+    border-radius: 8px;
+    padding: 22px 18px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(43,77,111,0.25);
+    width: 100%;
+  }
+  .center-node .pretitle {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    opacity: 0.7;
+    margin-bottom: 6px;
+  }
+  .center-node h3 {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 10px;
+    line-height: 1.2;
+  }
+  .center-node ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 12px;
+    text-align: left;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 10px;
+  }
+  .center-node ul li {
+    padding: 3px 0;
+    display: flex;
+    gap: 6px;
+  }
+  .center-node ul li::before {
+    content: "•";
+    opacity: 0.6;
+  }
+
+  .mind-leaf {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 8px 10px 8px 12px;
+    font-size: 12.5px;
+    line-height: 1.35;
+    position: relative;
+  }
+  .mind-leaf .role {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 2px;
+  }
+
+  .review-strip {
+    margin-top: 28px;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 18px;
+    align-items: center;
+  }
+  .review-strip .icon {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-serif);
+    font-size: 18px; font-weight: 700;
+  }
+  .review-strip .text { font-size: 13px; color: var(--ink-soft); }
+  .review-strip .text b { color: var(--ink); font-weight: 600; }
+  .review-strip .freq {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    color: var(--accent);
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Постановление СМ РБ № 1055<small>Опорные схемы · 30.12.2024</small></div>
+  <nav>
+    <a href="index.html">Содержание</a>
+    <a href="chapter-2.html" class="active">Гл. 2</a>
+    <a href="chapter-3.html">Гл. 3</a>
+    <a href="chapter-4.html">Гл. 4</a>
+    <a href="chapter-5.html">Гл. 5</a>
+    <a href="chapter-6.html">Гл. 6</a>
+    <a href="chapter-7.html">Гл. 7</a>
+    <a href="chapter-8.html">Гл. 8</a>
+  </nav>
+</header>
+
+<main class="scheme-page" id="scheme">
+  <header class="chapter-head">
+    <div class="chapter-num">2</div>
+    <div class="chapter-meta">
+      <div class="chapter-eyebrow">Глава 2 · стр. 5 · пп. 3–5</div>
+      <h1 class="chapter-title">Деятельность организаций по признанию детей в СОП и нуждающимися в государственной защите</h1>
+      <p class="chapter-sub">Какие организации, в каких видах деятельности и с какой периодичностью участвуют в системе признания и защиты.</p>
+    </div>
+  </header>
+
+  <!-- 7 видов деятельности (п. 3) -->
+  <h2 style="font-family: var(--font-serif); font-size: 20px; font-weight: 600; margin: 0 0 8px;">Семь направлений деятельности <span style="font-weight: 400; color: var(--ink-muted); font-size: 14px;">(п. 3)</span></h2>
+  <p style="font-size: 13px; color: var(--ink-soft); margin: 0 0 12px;">Организации в пределах своей компетенции участвуют в:</p>
+
+  <div class="activities">
+    <div class="activity"><span class="step">01</span>выявлении детей с критериями СОП</div>
+    <div class="activity"><span class="step">02</span>организации и проведении социального расследования</div>
+    <div class="activity"><span class="step">03</span>принятии решений о наличии критериев, признании, отобрании</div>
+    <div class="activity"><span class="step">04</span>реализации мероприятий по устранению критериев СОП</div>
+    <div class="activity"><span class="step">05</span>контроле условий содержания, воспитания и образования</div>
+    <div class="activity"><span class="step">06</span>социальном сопровождении после возвращения ребёнка</div>
+    <div class="activity"><span class="step">07</span>иной деятельности, предусмотренной Положением</div>
+  </div>
+
+  <!-- Mind map of organizations (п. 4) -->
+  <div class="mindmap">
+    <div class="mindmap-header">
+      <h2>Карта организаций-участников <span style="font-weight: 400; color: var(--ink-muted); font-size: 13px;">(п. 4)</span></h2>
+      <span class="count">13 типов · единая система</span>
+    </div>
+
+    <div class="mind-grid">
+      <!-- LEFT: state/admin/control -->
+      <div class="mind-col">
+        <div class="mind-leaf"><span class="role">Власть</span>Местные исполнительные и распорядительные органы</div>
+        <div class="mind-leaf"><span class="role">Координация</span>Комиссии по делам несовершеннолетних (КДН) — городских, районных исполкомов, местных администраций</div>
+        <div class="mind-leaf"><span class="role">Образование</span>Отделы образования (структурные подразделения исполкомов)</div>
+        <div class="mind-leaf"><span class="role">Образование</span>Учреждения образования</div>
+        <div class="mind-leaf"><span class="role">Охрана порядка</span>Территориальные органы внутренних дел</div>
+        <div class="mind-leaf"><span class="role">МЧС</span>Органы и подразделения по чрезвычайным ситуациям</div>
+      </div>
+
+      <!-- CENTER -->
+      <div class="mind-center">
+        <div class="center-node">
+          <div class="pretitle">Цель</div>
+          <h3>Признание ребёнка находящимся в СОП и нуждающимся в гос. защите</h3>
+          <ul>
+            <li>Выявление</li>
+            <li>Расследование</li>
+            <li>Решение</li>
+            <li>Защита и возврат</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT: health, social, housing, energy -->
+      <div class="mind-col">
+        <div class="mind-leaf"><span class="role">Здоровье</span>Государственные организации здравоохранения</div>
+        <div class="mind-leaf"><span class="role">Соц. защита</span>Органы по труду, занятости и социальной защите</div>
+        <div class="mind-leaf"><span class="role">Соц. услуги</span>Территориальные центры соц. обслуживания населения, центры соц. обслуживания семьи и детей</div>
+        <div class="mind-leaf"><span class="role">ЖКХ</span>Структурные подразделения исполкомов в сфере жилищно-коммунального хозяйства</div>
+        <div class="mind-leaf"><span class="role">Энергонадзор</span>Орган гос. энергетического и газового надзора · энергоснабжающие, газоснабжающие организации</div>
+        <div class="mind-leaf"><span class="role">ЖКУ-учёт</span>Организации, осуществляющие учёт, расчёт и начисление платы за ЖКУ</div>
+        <div class="mind-leaf"><span class="role">Общежития</span>Гос. организации, в чьём ведении жилые помещения гос. жилищного фонда в общежитиях</div>
+        <div class="mind-leaf"><span class="role">+ Иные</span>Иные организации</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Periodicity (п. 5) -->
+  <div class="review-strip">
+    <div class="icon">5</div>
+    <div class="text"><b>Областные (Минский городской), городские, районные исполкомы, местные администрации</b> рассматривают вопросы признания детей в СОП и нуждающимися в гос. защите.</div>
+    <div class="freq">не реже 1 × в 6 мес.</div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>← <a href="index.html">К содержанию</a></div>
+  <div><a href="chapter-3.html">Глава 3 · Выявление →</a></div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Глава 7 · Реализация мероприятий — Постановление № 1055</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .scheme-page { --accent: var(--c6); --accent-soft: var(--c6-soft); }
+  .chapter-num { color: var(--accent); }
+
+  .panel { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin-bottom: 18px; }
+  .panel h2 { font-family: var(--font-serif); font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+  .panel .sub { font-size: 12.5px; color: var(--ink-muted); margin: 0 0 14px; }
+
+  .header-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+  .head-tile {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px 14px;
+  }
+  .head-tile h4 { font-family: var(--font-serif); font-size: 13px; margin: 0 0 4px; color: var(--accent); }
+  .head-tile p { margin: 0; font-size: 12px; color: var(--ink-soft); line-height: 1.4; }
+  .head-tile .due { display: inline-block; background: var(--accent); color: white; padding: 2px 8px; border-radius: 100px; font-size: 11px; font-weight: 700; margin-top: 6px; }
+
+  .matrix {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 8px;
+  }
+  .org {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-size: 12.5px;
+    line-height: 1.35;
+  }
+  .org b { display: block; font-size: 12.5px; }
+  .org small { color: var(--ink-muted); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 2px; }
+  .duties {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 8px 14px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+  .duties ul { margin: 0; padding-left: 16px; }
+  .duties li { padding: 1px 0; }
+
+  .control-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .ctile { background: var(--bg); border: 1.5px solid var(--accent); border-radius: 6px; padding: 12px 14px; }
+  .ctile h4 { font-family: var(--font-serif); font-size: 13.5px; margin: 0 0 6px; }
+  .ctile p { margin: 0; font-size: 12px; color: var(--ink-soft); line-height: 1.45; }
+  .ctile .pill { display: inline-block; background: var(--accent); color: white; padding: 2px 8px; border-radius: 100px; font-size: 10.5px; font-weight: 700; margin-bottom: 6px; }
+
+  .final-info {
+    margin-top: 14px;
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 14px 18px;
+  }
+  .final-info h4 { margin: 0 0 6px; font-family: var(--font-serif); font-size: 14px; color: var(--accent); }
+  .final-info ul { margin: 4px 0 0; padding-left: 18px; font-size: 12px; color: var(--ink); line-height: 1.55; column-count: 2; column-gap: 24px; }
+  .final-info li { padding: 1px 0; break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Постановление СМ РБ № 1055<small>Опорные схемы · 30.12.2024</small></div>
+  <nav>
+    <a href="index.html">Содержание</a>
+    <a href="chapter-2.html">Гл. 2</a>
+    <a href="chapter-3.html">Гл. 3</a>
+    <a href="chapter-4.html">Гл. 4</a>
+    <a href="chapter-5.html">Гл. 5</a>
+    <a href="chapter-6.html">Гл. 6</a>
+    <a href="chapter-7.html" class="active">Гл. 7</a>
+    <a href="chapter-8.html">Гл. 8</a>
+  </nav>
+</header>
+
+<main class="scheme-page" id="scheme">
+  <header class="chapter-head">
+    <div class="chapter-num">7</div>
+    <div class="chapter-meta">
+      <div class="chapter-eyebrow">Глава 7 · стр. 11–14 · пп. 23–26</div>
+      <h1 class="chapter-title">Реализация мероприятий по устранению критериев СОП и выполнение плана защиты прав ребёнка</h1>
+      <p class="chapter-sub">План защиты прав, распределение компетенций между организациями и контроль исполнения на всех этапах.</p>
+    </div>
+  </header>
+
+  <!-- Plan -->
+  <div class="panel">
+    <h2>1. План защиты прав и законных интересов ребёнка <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 23)</span></h2>
+    <p class="sub">Утверждается руководителем районного (городского) исполкома, местной администрации района в городе после решения об отобрании ребёнка.</p>
+    <div class="header-row">
+      <div class="head-tile">
+        <h4>Кто утверждает</h4>
+        <p>Руководитель район./гор. исполкома, местной администрации района в городе.</p>
+      </div>
+      <div class="head-tile">
+        <h4>Когда утверждается</h4>
+        <p>После принятия решения об отобрании ребёнка.</p>
+        <span class="due">≤ 2 недели</span>
+      </div>
+      <div class="head-tile">
+        <h4>Что определяет</h4>
+        <p>Комплекс мероприятий по восстановлению семьи (форма — приложение 2). <b>Обязателен</b> для всех организаций п. 4 и их должностных лиц.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Matrix роли × компетенции (п. 24) -->
+  <div class="panel">
+    <h2>2. Матрица: организации × мероприятия <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 24)</span></h2>
+    <p class="sub">Реализацию мероприятий по устранению критериев СОП, выполнение плана защиты и социальное сопровождение семьи обеспечивают:</p>
+
+    <div class="matrix">
+      <div class="org"><small>24.1</small><b>Сельские, поселковые исполкомы</b></div>
+      <div class="duties"><ul>
+        <li>Помощь нуждающимся семьям в решении бытовых и жилищных вопросов</li>
+      </ul></div>
+
+      <div class="org"><small>24.2</small><b>Отделы образования</b></div>
+      <div class="duties"><ul>
+        <li>Реализация права ребёнка на получение образования</li>
+        <li>Доступность образования, в т. ч. для лиц с ОПФР, на всех уровнях основного, специального и дополнительного образования</li>
+        <li>Контроль за условиями содержания, воспитания и образования ребёнка</li>
+      </ul></div>
+
+      <div class="org"><small>24.3</small><b>Учреждения образования (СПЦ)</b></div>
+      <div class="duties"><ul>
+        <li>Создание специальных условий и коррекционно-педагогической помощи для лиц с ОПФР</li>
+        <li>Психологическая помощь и социально-педагогическая поддержка ребёнку и родителям</li>
+        <li>Контроль за условиями содержания, воспитания и образования детей в СОП</li>
+      </ul></div>
+
+      <div class="org"><small>24.4</small><b>Организации здравоохранения</b></div>
+      <div class="duties"><ul>
+        <li>Оказание медицинской помощи; консультирование родителей по быту, уходу, питанию ребёнка</li>
+        <li>Обучение навыкам ухода за новорождёнными и детьми раннего возраста</li>
+        <li>Консультирование по формированию здорового образа жизни</li>
+        <li>Контроль за выполнением рекомендаций по медпрофилактике, диагностике, лечению, реабилитации</li>
+        <li>Медицинское наблюдение детей дошкольного возраста и детей-инвалидов, в т. ч. на дому</li>
+        <li>Выявление родителей, злоупотребляющих алкоголем/потребляющих ПАВ, нуждающихся в опеке/попечительстве</li>
+        <li>Подготовка материалов и участие в делах о признании родителей недееспособными или ограниченно дееспособными</li>
+      </ul></div>
+
+      <div class="org"><small>24.5</small><b>Органы по труду, занятости и соц. защите · ТЦСОН · центры соц. обслуживания семьи и детей</b></div>
+      <div class="duties"><ul>
+        <li>Обследование многодетных, с детьми-инвалидами, с детьми в СОП</li>
+        <li>Социальные услуги по потребностям семьи; назначение ГАСП, материальной помощи, пенсий и пособий</li>
+        <li>Распределение безвозмездной (спонсорской), иностранной помощи, пожертвований</li>
+        <li>Содействие родителям в трудоустройстве, проф. подготовке/переподготовке, повышении квалификации, ИП-деятельности; временная занятость детей в свободное от учёбы время</li>
+        <li>Профилактика СОП несовершеннолетних, противодействие домашнему насилию</li>
+        <li>При признании родителей недееспособными/ограниченно дееспособными — назначение опекуна (попечителя) и контроль</li>
+      </ul></div>
+
+      <div class="org"><small>24.6</small><b>Территориальные органы внутренних дел</b></div>
+      <div class="duties"><ul>
+        <li>Беседы и лекции по обеспечению общественного порядка и профилактике правонарушений</li>
+        <li>Подготовка документов для направления родителей и других членов семьи в ЛТП</li>
+      </ul></div>
+
+      <div class="org"><small>24.7</small><b>Органы и подразделения по ЧС</b></div>
+      <div class="duties"><ul>
+        <li>Информационно-разъяснительная работа о соблюдении требований пожарной безопасности</li>
+      </ul></div>
+
+      <div class="org"><small>24.8</small><b>Структурные подразделения исполкомов в сфере ЖКХ</b></div>
+      <div class="duties"><ul>
+        <li>Содействие в постановке на учёт граждан, нуждающихся в улучшении жилищных условий</li>
+      </ul></div>
+
+      <div class="org"><small>24.9</small><b>Организации учёта/расчёта/начисления платы за ЖКУ</b></div>
+      <div class="duties"><ul>
+        <li>Уведомление родителей о задолженности по оплате ЖКУ, возмещению расходов на электроэнергию во вспомогательных помещениях, на работу оборудования (включая лифты) в МКД</li>
+      </ul></div>
+
+      <div class="org"><small>24.10</small><b>Орган гос. энергетического и газового надзора · энерго- и газоснабжающие организации</b></div>
+      <div class="duties"><ul>
+        <li>Информационно-разъяснительная работа о безопасности эксплуатации энергоустановок, газового оборудования и газопроводов; пользования электрической, тепловой энергией и газом в быту</li>
+      </ul></div>
+
+      <div class="org"><small>24.11</small><b>Иные организации</b></div>
+      <div class="duties"><ul>
+        <li>В случаях реализации мероприятий по устранению критериев СОП, выполнения плана защиты, социального сопровождения семьи — в пределах компетенции</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <!-- Контроль -->
+  <div class="panel">
+    <h2>3. Контроль выполнения плана защиты <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 25)</span></h2>
+    <div class="control-grid">
+      <div class="ctile">
+        <span class="pill">не реже 1 × в 2 мес.</span>
+        <h4>Заседания КДН</h4>
+        <p>КДН заслушивает родителей и ответственные организации о выполнении плана защиты прав и законных интересов ребёнка.</p>
+      </div>
+      <div class="ctile">
+        <span class="pill">≤ 10 раб. дней до</span>
+        <h4>Уведомление о заседании</h4>
+        <p>Направляется ответственным организациям и родителям до даты заседания КДН.</p>
+      </div>
+      <div class="ctile">
+        <span class="pill">≤ 5 раб. дней до</span>
+        <h4>Доклад организаций</h4>
+        <p>Ответственные организации информируют КДН о выполнении плана. По итогам — при необходимости — решение о доп. мероприятиях со сроками и ответственными.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Итоговая информация (п. 26) -->
+  <div class="panel" style="margin-bottom: 0;">
+    <h2>4. Итоговая информация о реализации плана <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 26)</span></h2>
+    <p class="sub">Не позднее <b>5 месяцев</b> с даты решения об отобрании организации по запросу КДН осуществляют выход по месту жительства семьи и предоставляют итоговую информацию с выводами о возможности возвращения ребёнка и предложениями о социальном сопровождении.</p>
+
+    <div class="final-info">
+      <h4>Что дополнительно отражают разные ведомства:</h4>
+      <ul>
+        <li><b>Отделы образования:</b> сведения о принятых родителями мерах по восстановлению семьи, создании условий, общении с ребёнком; результаты диагностики детско-родительских отношений; акт обследования условий жизни родителей</li>
+        <li><b>Территориальные органы внутренних дел:</b> сведения о домашнем насилии; о привлечении в период отобрания родителей и иных лиц к административной и (или) уголовной ответственности</li>
+        <li><b>Организации здравоохранения:</b> результаты медицинских осмотров ребёнка; сведения о посещении родителями ребёнка в организациях здравоохранения</li>
+        <li><b>МЧС, энергонадзор, энерго-/газоснабжающие:</b> соблюдение в жилых помещениях, куда планируется возвращение ребёнка, требований пожарной безопасности, безопасности энергоустановок, газового оборудования и газопроводов</li>
+        <li><b>Органы по труду, занятости и соц. защите · ТЦСОН · центры соц. обслуживания семьи и детей:</b> сведения о трудоустройстве родителей и явке на работу</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>← <a href="chapter-6.html">Глава 6</a></div>
+  <div><a href="chapter-8.html">Глава 8 · Возвращение / лишение прав →</a></div>
+</footer>
+
+</body>
+</html>

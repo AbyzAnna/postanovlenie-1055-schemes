@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Опорные схемы — Постановление № 1055</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 40px 60px;
+}
+.hero .doctag {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-muted);
+  margin-bottom: 22px;
+}
+.hero h1 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 24px;
+  text-wrap: balance;
+  max-width: 22ch;
+}
+.hero .lede {
+  font-size: 18px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  max-width: 68ch;
+}
+.hero .meta {
+  margin-top: 36px;
+  display: flex;
+  gap: 48px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+  font-size: 13px;
+}
+.hero .meta div { display: flex; flex-direction: column; gap: 2px; }
+.hero .meta .label { color: var(--ink-muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
+.hero .meta .value { font-weight: 600; }
+
+.toc {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 40px 100px;
+}
+.toc h2 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 28px;
+  margin: 0 0 28px;
+  letter-spacing: -0.01em;
+}
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.chapter-card {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 22px;
+  align-items: start;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  transition: transform .15s, box-shadow .15s;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+.chapter-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(26,26,26,0.08);
+}
+.chapter-card .num {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 0.85;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+}
+.chapter-card .body h3 {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 600;
+  margin: 4px 0 6px;
+  letter-spacing: -0.005em;
+  line-height: 1.2;
+}
+.chapter-card .body p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+.chapter-card .body .schema-type {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  font-weight: 600;
+}
+.chapter-card .arrow {
+  align-self: center;
+  color: var(--ink-muted);
+  font-size: 20px;
+}
+
+.downloads {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 32px 40px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+}
+.downloads h3 {
+  font-family: var(--font-serif);
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.downloads p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.dl-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 13px; }
+.dl-list a {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg);
+}
+.dl-list a:hover { border-color: var(--ink); }
+.dl-list a span.fmt { color: var(--ink-muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">
+    Постановление СМ РБ № 1055
+    <small>Опорные схемы · 30.12.2024</small>
+  </div>
+  <nav>
+    <a href="index.html" class="active">Содержание</a>
+    <a href="chapter-2.html">Гл. 2</a>
+    <a href="chapter-3.html">Гл. 3</a>
+    <a href="chapter-4.html">Гл. 4</a>
+    <a href="chapter-5.html">Гл. 5</a>
+    <a href="chapter-6.html">Гл. 6</a>
+    <a href="chapter-7.html">Гл. 7</a>
+    <a href="chapter-8.html">Гл. 8</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="doctag">Положение · Главы 1–8 · Стр. 5–15</div>
+  <h1>Признание детей в социально опасном положении</h1>
+  <p class="lede">Восемь визуальных схем — алгоритмы, временные шкалы и матрицы — раскрывающие порядок выявления, расследования, принятия решений и возврата ребёнка в семью согласно постановлению Совета Министров Республики Беларусь от 30 декабря 2024 г. № 1055.</p>
+
+  <div class="meta">
+    <div><span class="label">Дата принятия</span><span class="value">30 декабря 2024 г.</span></div>
+    <div><span class="label">Вступление в силу</span><span class="value">1 января 2025 г.</span></div>
+    <div><span class="label">Глав в Положении</span><span class="value">8 (показаны 2–8)</span></div>
+    <div><span class="label">Объём</span><span class="value">18 страниц</span></div>
+  </div>
+</section>
+
+<section class="toc">
+  <h2>Содержание · опорные схемы по главам</h2>
+  <div class="chapter-grid">
+
+    <a class="chapter-card" href="chapter-2.html" style="--accent: var(--c1);">
+      <div class="num">2</div>
+      <div class="body">
+        <h3>Деятельность организаций</h3>
+        <p>13 типов организаций, участвующих в признании СОП и государственной защите ребёнка.</p>
+        <span class="schema-type">Mind map · карта участников</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="chapter-card" href="chapter-3.html" style="--accent: var(--c2);">
+      <div class="num">3</div>
+      <div class="body">
+        <h3>Выявление неблагоприятной обстановки</h3>
+        <p>Кто и при каких обстоятельствах выявляет признаки СОП в семье; маршрут информации.</p>
+        <span class="schema-type">Матрица · кто → когда</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="chapter-card" href="chapter-4.html" style="--accent: var(--c3);">
+      <div class="num">4</div>
+      <div class="body">
+        <h3>Социальное расследование</h3>
+        <p>Процедура за 15 рабочих дней: обследование, акт, запросы, совет профилактики.</p>
+        <span class="schema-type">Блок-схема · сроки и ветвления</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="chapter-card" href="chapter-5.html" style="--accent: var(--c4);">
+      <div class="num">5</div>
+      <div class="body">
+        <h3>Решение о наличии критериев СОП</h3>
+        <p>Рассмотрение материалов КДН, контроль, основания для прекращения исполнения.</p>
+        <span class="schema-type">Блок-схема · решения и контроль</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="chapter-card" href="chapter-6.html" style="--accent: var(--c5);">
+      <div class="num">6</div>
+      <div class="body">
+        <h3>Отобрание ребёнка и учёт</h3>
+        <p>Основания, 3-дневный срок принятия решения, рассылка копий, учёт детей.</p>
+        <span class="schema-type">Блок-схема + radial · рассылка</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="chapter-card" href="chapter-7.html" style="--accent: var(--c6);">
+      <div class="num">7</div>
+      <div class="body">
+        <h3>Реализация мероприятий и план защиты</h3>
+        <p>10 типов организаций × их компетенции в плане защиты прав и интересов ребёнка.</p>
+        <span class="schema-type">Матрица · роли × мероприятия</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="chapter-card" href="chapter-8.html" style="--accent: var(--c7);">
+      <div class="num">8</div>
+      <div class="body">
+        <h3>Возвращение, лишение прав, прекращение</h3>
+        <p>6 месяцев на восстановление семьи; три варианта решения КДН по итогам.</p>
+        <span class="schema-type">Timeline + дерево решений</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <div class="chapter-card" style="--accent: var(--ink-muted); cursor: default; opacity: 0.7;">
+      <div class="num">∑</div>
+      <div class="body">
+        <h3>Все схемы — PNG-файлы</h3>
+        <p>Каждая схема доступна в двух размерах: A4 альбомный (для печати) и 1920×1080 (для презентаций).</p>
+        <span class="schema-type">См. папку /png</span>
+      </div>
+      <div class="arrow">↓</div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div>Источник: Национальный правовой Интернет-портал Республики Беларусь · 5/54424</div>
+  <div>Опорные схемы для учебных целей</div>
+</footer>
+
+</body>
+</html>

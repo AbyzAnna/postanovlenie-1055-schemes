@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Глава 8 · Возвращение / лишение прав — Постановление № 1055</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .scheme-page { --accent: var(--c7); --accent-soft: var(--c7-soft); }
+  .chapter-num { color: var(--accent); }
+
+  .panel { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin-bottom: 18px; }
+  .panel h2 { font-family: var(--font-serif); font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+  .panel .sub { font-size: 12.5px; color: var(--ink-muted); margin: 0 0 14px; }
+
+  /* Timeline */
+  .timeline {
+    position: relative;
+    padding: 18px 8px 8px;
+  }
+  .timeline-track {
+    position: relative;
+    height: 4px;
+    background: var(--accent-soft);
+    margin: 36px 16px 56px;
+    border-radius: 4px;
+  }
+  .timeline-track::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-soft));
+    border-radius: 4px;
+  }
+  .tl-marker {
+    position: absolute;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 200px;
+  }
+  .tl-marker .dot {
+    width: 14px; height: 14px;
+    background: var(--accent); border-radius: 50%;
+    margin: -5px auto 8px;
+    border: 3px solid var(--bg-card);
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+  .tl-marker .lbl {
+    font-family: var(--font-serif); font-size: 13px; font-weight: 600;
+    margin-bottom: 2px;
+  }
+  .tl-marker .desc {
+    font-size: 11.5px; color: var(--ink-soft); line-height: 1.35;
+  }
+  .tl-marker.above { top: -50px; }
+  .tl-marker.below { top: 18px; }
+
+  /* Decision tree */
+  .verdict-bar {
+    background: var(--accent);
+    color: white;
+    padding: 14px 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 8px auto 18px;
+    max-width: 620px;
+  }
+  .verdict-bar .pre { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; opacity: 0.8; margin-bottom: 4px; }
+  .verdict-bar h3 { font-family: var(--font-serif); font-size: 17px; margin: 0; }
+
+  .three-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .col-card {
+    background: var(--bg);
+    border: 1.5px solid var(--accent);
+    border-top: 6px solid var(--accent);
+    border-radius: 6px;
+    padding: 16px;
+  }
+  .col-card .verdict-tag {
+    display: inline-block; background: var(--accent-soft); color: var(--accent);
+    padding: 3px 10px; border-radius: 100px; font-size: 11px; font-weight: 700;
+    margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.06em;
+  }
+  .col-card h4 { font-family: var(--font-serif); font-size: 15px; margin: 0 0 8px; line-height: 1.25; }
+  .col-card p { margin: 0 0 8px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; }
+  .col-card ul { margin: 4px 0 0; padding-left: 18px; font-size: 12px; color: var(--ink); line-height: 1.5; }
+  .col-card .next { display: inline-block; margin-top: 8px; background: var(--accent); color: white; padding: 4px 10px; border-radius: 100px; font-size: 11px; font-weight: 700; }
+
+  .protocol-strip {
+    margin-top: 14px;
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 12.5px; color: var(--ink); line-height: 1.5;
+  }
+  .protocol-strip b { color: var(--accent); }
+
+  .legend {
+    display: flex; gap: 22px; flex-wrap: wrap;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 8px;
+  }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--accent); margin-right: 6px; vertical-align: middle; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Постановление СМ РБ № 1055<small>Опорные схемы · 30.12.2024</small></div>
+  <nav>
+    <a href="index.html">Содержание</a>
+    <a href="chapter-2.html">Гл. 2</a>
+    <a href="chapter-3.html">Гл. 3</a>
+    <a href="chapter-4.html">Гл. 4</a>
+    <a href="chapter-5.html">Гл. 5</a>
+    <a href="chapter-6.html">Гл. 6</a>
+    <a href="chapter-7.html">Гл. 7</a>
+    <a href="chapter-8.html" class="active">Гл. 8</a>
+  </nav>
+</header>
+
+<main class="scheme-page" id="scheme">
+  <header class="chapter-head">
+    <div class="chapter-num">8</div>
+    <div class="chapter-meta">
+      <div class="chapter-eyebrow">Глава 8 · стр. 14–15 · пп. 27–28</div>
+      <h1 class="chapter-title">Возвращение ребёнка, лишение/отобрание без лишения родительских прав, прекращение исполнения</h1>
+      <p class="chapter-sub">Шесть месяцев на восстановление семьи и три варианта решения комиссии по делам несовершеннолетних по итогам.</p>
+    </div>
+  </header>
+
+  <!-- Timeline 6 months -->
+  <div class="panel">
+    <h2>1. Шестимесячный цикл от отобрания до итогового заседания <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(пп. 26–27)</span></h2>
+    <p class="sub">От принятия решения об отобрании ребёнка до итогового заседания КДН — не более 6 месяцев.</p>
+
+    <div class="timeline">
+      <div class="timeline-track">
+        <div class="tl-marker above" style="left: 0%;">
+          <div class="lbl">Старт · 0 мес.</div>
+          <div class="desc">Решение КДН об отобрании ребёнка</div>
+          <div class="dot"></div>
+        </div>
+        <div class="tl-marker below" style="left: 8%;">
+          <div class="dot"></div>
+          <div class="lbl">≤ 2 нед.</div>
+          <div class="desc">Утверждение плана защиты прав и интересов ребёнка (п. 23)</div>
+        </div>
+        <div class="tl-marker above" style="left: 50%;">
+          <div class="lbl">Каждые 2 мес.</div>
+          <div class="desc">Заседания КДН: заслушивание родителей и организаций о выполнении плана (п. 25)</div>
+          <div class="dot"></div>
+        </div>
+        <div class="tl-marker below" style="left: 83%;">
+          <div class="dot"></div>
+          <div class="lbl">5 мес.</div>
+          <div class="desc">Выход организаций по месту жительства; итоговая информация в КДН (п. 26)</div>
+        </div>
+        <div class="tl-marker above" style="left: 100%;">
+          <div class="lbl">≤ 6 мес.</div>
+          <div class="desc">Итоговое заседание КДН: одно из трёх решений (п. 27)</div>
+          <div class="dot"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decision tree -->
+  <div class="panel">
+    <h2>2. Итоговое заседание КДН: три варианта решения <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 27)</span></h2>
+    <p class="sub">На заседании рассматривается итоговая информация (п. 26), заслушиваются мнения членов комиссии и родителей; путём <b>открытого голосования</b> принимается одно из решений.</p>
+
+    <div class="verdict-bar">
+      <div class="pre">Открытое голосование членов КДН</div>
+      <h3>Итоговое решение</h3>
+    </div>
+
+    <div class="three-cols">
+      <div class="col-card">
+        <span class="verdict-tag">Вариант A · восстановление семьи</span>
+        <h4>Возвращение ребёнка (детей) родителям (родителю)</h4>
+        <p>Если критерии и показатели СОП устранены, условия для восстановления семьи созданы.</p>
+        <span class="next">+ социальное сопровождение семьи · п. 28</span>
+      </div>
+
+      <div class="col-card">
+        <span class="verdict-tag">Вариант B · через суд</span>
+        <h4>Обращение в суд с иском о лишении родителей (родителя) родительских прав</h4>
+        <p>Когда поведение родителей не позволяет вернуть ребёнка в семью.</p>
+        <ul>
+          <li>Решение реализуется через судебный иск</li>
+          <li>Ребёнок остаётся под государственным обеспечением</li>
+        </ul>
+      </div>
+
+      <div class="col-card">
+        <span class="verdict-tag">Вариант C · через суд</span>
+        <h4>Иск об отобрании ребёнка (детей) у родителей (родителя) без лишения родительских прав</h4>
+        <p>Альтернатива лишению прав; родительские права формально сохраняются.</p>
+        <ul>
+          <li>Решение реализуется через судебный иск</li>
+          <li>Сохраняется возможность восстановления семьи в дальнейшем</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="protocol-strip">
+      <b>Протокол заседания (п. 27, ч. 2):</b> при принятии любого из решений в протоколе заседания КДН отражаются <b>персональные мнения</b> членов комиссии (при их наличии) и <b>итоги голосования</b>.
+    </div>
+  </div>
+
+  <!-- Социальное сопровождение -->
+  <div class="panel" style="margin-bottom: 0;">
+    <h2>3. При возвращении ребёнка → социальное сопровождение семьи <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 28)</span></h2>
+    <p class="sub">При принятии решения о возвращении ребёнка (детей) родителям КДН утверждает мероприятия по социальному сопровождению семьи — комплекс мер, реализуемый на основе межведомственного взаимодействия.</p>
+
+    <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 6px;">
+      <div style="background:var(--bg); border:1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 4px; padding: 12px 14px;">
+        <div style="font-size:10.5px; text-transform: uppercase; letter-spacing:0.08em; color: var(--accent); font-weight:700; margin-bottom: 4px;">Контроль</div>
+        <div style="font-size:12.5px; color: var(--ink-soft); line-height: 1.5;">за условиями жизни и воспитания ребёнка (детей) после возвращения в семью</div>
+      </div>
+      <div style="background:var(--bg); border:1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 4px; padding: 12px 14px;">
+        <div style="font-size:10.5px; text-transform: uppercase; letter-spacing:0.08em; color: var(--accent); font-weight:700; margin-bottom: 4px;">Расходование выплат</div>
+        <div style="font-size:12.5px; color: var(--ink-soft); line-height: 1.5;">контроль надлежащего расходования родителями социальных выплат, назначенных на ребёнка (детей)</div>
+      </div>
+      <div style="background:var(--bg); border:1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 4px; padding: 12px 14px;">
+        <div style="font-size:10.5px; text-transform: uppercase; letter-spacing:0.08em; color: var(--accent); font-weight:700; margin-bottom: 4px;">Оперативная помощь</div>
+        <div style="font-size:12.5px; color: var(--ink-soft); line-height: 1.5;">в решении индивидуальных проблем семьи на основе межведомственного взаимодействия</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>← <a href="chapter-7.html">Глава 7</a></div>
+  <div><a href="index.html">К содержанию ↑</a></div>
+</footer>
+
+</body>
+</html>

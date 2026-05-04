@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Глава 4 · Социальное расследование — Постановление № 1055</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .scheme-page { --accent: var(--c3); --accent-soft: var(--c3-soft); }
+  .chapter-num { color: var(--accent); }
+
+  .timeline-wrap {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    position: relative;
+  }
+  .timeline-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 18px;
+  }
+  .timeline-head h2 {
+    font-family: var(--font-serif); font-size: 20px; font-weight: 600; margin: 0;
+  }
+  .timeline-head .total {
+    font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent);
+    background: var(--accent-soft); padding: 4px 10px; border-radius: 100px; font-weight: 600;
+  }
+
+  /* Linear flowchart */
+  .flow-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    position: relative;
+  }
+  .step {
+    background: var(--bg);
+    border: 1.5px solid var(--accent);
+    border-radius: 6px;
+    padding: 14px;
+    position: relative;
+  }
+  .step .num {
+    position: absolute; top: -12px; left: 14px;
+    background: var(--accent); color: white;
+    font-size: 11px; font-weight: 700;
+    padding: 3px 10px; border-radius: 100px;
+    letter-spacing: 0.06em;
+  }
+  .step h4 {
+    font-family: var(--font-serif); font-size: 14px; margin: 6px 0 6px; line-height: 1.2;
+  }
+  .step p { margin: 0; font-size: 11.5px; color: var(--ink-soft); line-height: 1.4; }
+  .step .timer {
+    margin-top: 8px;
+    background: var(--accent-soft); color: var(--accent);
+    padding: 4px 8px; border-radius: 4px;
+    font-size: 11px; font-weight: 700; display: inline-block;
+  }
+  .step .actor {
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--ink-muted); font-weight: 600; margin-top: 2px;
+  }
+
+  .branches {
+    margin-top: 28px;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .branches h2 {
+    font-family: var(--font-serif); font-size: 20px; font-weight: 600; margin: 0 0 6px;
+  }
+  .branches > p { margin: 0 0 18px; font-size: 13px; color: var(--ink-soft); }
+
+  .decision-bar {
+    text-align: center;
+    background: var(--accent);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-family: var(--font-serif);
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 auto 16px;
+    max-width: 480px;
+  }
+  .three-branches {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  }
+  .branch {
+    background: var(--bg);
+    border: 1.5px solid var(--accent);
+    border-radius: 6px;
+    padding: 16px;
+    border-top: 6px solid var(--accent);
+  }
+  .branch h4 {
+    font-family: var(--font-serif); font-size: 14px; margin: 0 0 6px; line-height: 1.25;
+  }
+  .branch .verdict {
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--accent); font-weight: 700; margin-bottom: 6px;
+  }
+  .branch p { margin: 0 0 8px; font-size: 12px; color: var(--ink-soft); line-height: 1.45; }
+  .branch ul { margin: 6px 0 0; padding-left: 18px; font-size: 12px; color: var(--ink-soft); }
+  .branch ul li { padding: 2px 0; }
+  .branch .due { display: inline-block; background: var(--accent-soft); color: var(--accent); padding: 3px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; margin-top: 6px; }
+
+  .followup {
+    margin-top: 24px;
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    padding: 14px 18px;
+    border-radius: 4px;
+    font-size: 13px; color: var(--ink); line-height: 1.5;
+  }
+  .followup b { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Постановление СМ РБ № 1055<small>Опорные схемы · 30.12.2024</small></div>
+  <nav>
+    <a href="index.html">Содержание</a>
+    <a href="chapter-2.html">Гл. 2</a>
+    <a href="chapter-3.html">Гл. 3</a>
+    <a href="chapter-4.html" class="active">Гл. 4</a>
+    <a href="chapter-5.html">Гл. 5</a>
+    <a href="chapter-6.html">Гл. 6</a>
+    <a href="chapter-7.html">Гл. 7</a>
+    <a href="chapter-8.html">Гл. 8</a>
+  </nav>
+</header>
+
+<main class="scheme-page" id="scheme">
+  <header class="chapter-head">
+    <div class="chapter-num">4</div>
+    <div class="chapter-meta">
+      <div class="chapter-eyebrow">Глава 4 · стр. 7–9 · пп. 9–15</div>
+      <h1 class="chapter-title">Проведение социального расследования</h1>
+      <p class="chapter-sub">Алгоритм с точными сроками — от решения о начале расследования до решения совета профилактики и последующих действий.</p>
+    </div>
+  </header>
+
+  <div class="timeline-wrap">
+    <div class="timeline-head">
+      <h2>Алгоритм социального расследования</h2>
+      <span class="total">всего · до 15 рабочих дней</span>
+    </div>
+
+    <div class="flow-grid">
+      <div class="step">
+        <span class="num">1 · п. 9</span>
+        <div class="actor">Руководитель учреждения образования / СПЦ</div>
+        <h4>Решение о проведении расследования</h4>
+        <p>Определяет состав комиссии, срок (≤ 15 раб. дней), порядок и срок обследования, дату совета профилактики.</p>
+        <span class="timer">≤ 1 раб. день со дня поступления информации</span>
+      </div>
+
+      <div class="step">
+        <span class="num">2 · п. 11</span>
+        <div class="actor">Комиссия по расследованию</div>
+        <h4>Обследование условий жизни и воспитания</h4>
+        <p>Составляется акт обследования: сведения о ребёнке, родителях, иных лицах; выводы об условиях, расходовании выплат, наличии критериев СОП.</p>
+        <span class="timer">≤ 3 раб. дня от решения о расследовании</span>
+      </div>
+
+      <div class="step">
+        <span class="num">3 · п. 12</span>
+        <div class="actor">Учреждение образования / СПЦ → организации п. 4</div>
+        <h4>Запросы информации и предложений</h4>
+        <p>Запрос сведений о ребёнке, родителях, иных лицах и предложений о мероприятиях по устранению критериев СОП.</p>
+        <span class="timer">запрос: ≤ 4 раб. дня · ответ: ≤ 5 раб. дней</span>
+      </div>
+
+      <div class="step">
+        <span class="num">4 · п. 12</span>
+        <div class="actor">Учреждение образования / СПЦ</div>
+        <h4>Анализ и обобщённая информация</h4>
+        <p>На основании акта и поступивших сведений анализируются критерии СОП; готовится обобщённая информация для совета профилактики.</p>
+        <span class="timer">в рамках 15 раб. дней</span>
+      </div>
+
+      <div class="step">
+        <span class="num">5 · п. 13</span>
+        <div class="actor">Совет профилактики</div>
+        <h4>Заседание и решение</h4>
+        <p>Рассматривает акт обследования и обобщённую информацию. Принимает одно из трёх решений ↓</p>
+        <span class="timer">завершает 15-дневный цикл</span>
+      </div>
+    </div>
+
+    <p style="font-size: 12px; color: var(--ink-muted); margin: 18px 0 0;">Подписи акта: акт обследования подписывается членами комиссии и предъявляется родителям; при отказе от ознакомления — отметка с указанием причин (п. 11). Также: при необходимости в расследовании по письменному уведомлению участвуют представители организаций п. 4 (п. 10).</p>
+  </div>
+
+  <!-- Three branches of council decision -->
+  <div class="branches">
+    <h2>Три варианта решения совета профилактики <span style="font-weight: 400; color: var(--ink-muted); font-size: 13px;">(п. 13)</span></h2>
+    <p>По итогам рассмотрения акта и обобщённой информации совет профилактики принимает <b>одно из трёх</b> решений.</p>
+
+    <div class="decision-bar">Решение совета профилактики</div>
+
+    <div class="three-branches">
+      <div class="branch">
+        <div class="verdict">Вариант A · есть критерии</div>
+        <h4>Обращение в КДН с ходатайством</h4>
+        <p>О принятии решения о наличии в семье критериев и показателей социально опасного положения.</p>
+        <ul>
+          <li>Ходатайство</li>
+          <li>Выписка из решения совета профилактики</li>
+          <li>Акт обследования</li>
+          <li>Обобщённая информация</li>
+          <li>Предложения о мероприятиях</li>
+        </ul>
+        <span class="due">≤ 3 раб. дня после заседания · п. 14</span>
+      </div>
+
+      <div class="branch">
+        <div class="verdict">Вариант B · трудная жизненная ситуация</div>
+        <h4>Рекомендация родителям обратиться за помощью</h4>
+        <p>Учреждение образования / СПЦ направляет выписку из решения в соответствующую организацию п. 4 для оказания помощи по устранению трудной жизненной ситуации.</p>
+        <span class="due">≤ 1 раб. день после заседания · п. 14</span>
+      </div>
+
+      <div class="branch">
+        <div class="verdict">Вариант C · критериев нет</div>
+        <h4>Информирование отдела образования</h4>
+        <p>Совет профилактики информирует отдел образования об отсутствии критериев и показателей СОП.</p>
+        <span class="due">≤ 3 раб. дня после заседания · п. 13</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="followup">
+    <b>Контроль по варианту B (п. 15):</b> организации, оказывающие помощь по трудной жизненной ситуации, не позднее <b>14 рабочих дней</b> со дня получения выписки направляют в учреждение образования / СПЦ информацию об оказании помощи либо о необращении родителей — для контроля условий жизни ребёнка либо для последующего обращения в КДН.
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>← <a href="chapter-3.html">Глава 3</a></div>
+  <div><a href="chapter-5.html">Глава 5 · Решение КДН →</a></div>
+</footer>
+
+</body>
+</html>

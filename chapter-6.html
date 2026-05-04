@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Глава 6 · Отобрание ребёнка — Постановление № 1055</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .scheme-page { --accent: var(--c5); --accent-soft: var(--c5-soft); }
+  .chapter-num { color: var(--accent); }
+
+  .panel { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin-bottom: 22px; }
+  .panel h2 { font-family: var(--font-serif); font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+  .panel .sub { font-size: 12.5px; color: var(--ink-muted); margin: 0 0 16px; }
+
+  .grounds-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .ground-item {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 1.45;
+  }
+  .ground-item b { color: var(--accent); }
+
+  .timing-bar {
+    margin-top: 14px;
+    background: var(--accent);
+    color: white;
+    border-radius: 6px;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .timing-bar .big { font-family: var(--font-serif); font-size: 22px; font-weight: 700; }
+  .timing-bar .desc { font-size: 13px; opacity: 0.92; }
+  .timing-bar .meta { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.75; }
+
+  /* Distribution diagram (radial-ish) */
+  .distribute {
+    display: grid;
+    grid-template-columns: 1fr 280px 1fr;
+    gap: 18px;
+    align-items: center;
+  }
+  .dist-side { display: flex; flex-direction: column; gap: 8px; }
+  .dist-target {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    line-height: 1.4;
+  }
+  .dist-target .role { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); font-weight: 700; margin-bottom: 2px; }
+  .dist-center {
+    background: var(--accent);
+    color: white;
+    border-radius: 8px;
+    padding: 22px 18px;
+    text-align: center;
+  }
+  .dist-center .pre { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; opacity: 0.75; margin-bottom: 6px; }
+  .dist-center h3 { font-family: var(--font-serif); font-size: 17px; margin: 0 0 8px; line-height: 1.2; }
+  .dist-center .pill {
+    display: inline-block; background: rgba(255,255,255,0.18); color: white;
+    padding: 4px 10px; border-radius: 100px; font-size: 11px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.06em;
+  }
+
+  .receipt-strip {
+    margin-top: 14px;
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 12.5px; color: var(--ink); line-height: 1.5;
+  }
+  .receipt-strip b { color: var(--accent); }
+
+  .accounting {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 22px;
+    align-items: center;
+  }
+  .accounting .icon {
+    width: 70px; height: 70px;
+    background: var(--accent); color: white;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-serif); font-size: 26px; font-weight: 700;
+  }
+  .accounting h3 { font-family: var(--font-serif); font-size: 17px; margin: 0 0 4px; }
+  .accounting p { margin: 0; font-size: 13px; color: var(--ink-soft); line-height: 1.5; }
+  .accounting p b { color: var(--ink); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Постановление СМ РБ № 1055<small>Опорные схемы · 30.12.2024</small></div>
+  <nav>
+    <a href="index.html">Содержание</a>
+    <a href="chapter-2.html">Гл. 2</a>
+    <a href="chapter-3.html">Гл. 3</a>
+    <a href="chapter-4.html">Гл. 4</a>
+    <a href="chapter-5.html">Гл. 5</a>
+    <a href="chapter-6.html" class="active">Гл. 6</a>
+    <a href="chapter-7.html">Гл. 7</a>
+    <a href="chapter-8.html">Гл. 8</a>
+  </nav>
+</header>
+
+<main class="scheme-page" id="scheme">
+  <header class="chapter-head">
+    <div class="chapter-num">6</div>
+    <div class="chapter-meta">
+      <div class="chapter-eyebrow">Глава 6 · стр. 11 · пп. 21–22</div>
+      <h1 class="chapter-title">Принятие решения об отобрании ребёнка и учёт детей в СОП</h1>
+      <p class="chapter-sub">Основания, сроки и адресаты копий решения; порядок учёта детей, признанных нуждающимися в государственной защите.</p>
+    </div>
+  </header>
+
+  <div class="panel">
+    <h2>1. Основания для решения об отобрании <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 21, ч. 1)</span></h2>
+    <p class="sub">Установлено, что родители (родитель):</p>
+
+    <div class="grounds-list">
+      <div class="ground-item"><b>Аморальный образ жизни</b> — оказывает вредное воздействие на ребёнка (детей)</div>
+      <div class="ground-item"><b>Хронический алкоголизм или наркомания</b> родителей (родителя)</div>
+      <div class="ground-item"><b>Иное ненадлежащее выполнение</b> обязанностей по воспитанию и содержанию ребёнка (детей)</div>
+      <div class="ground-item">В связи с чем ребёнок (дети) <b>находится в социально опасном положении</b></div>
+    </div>
+
+    <div class="timing-bar">
+      <div>
+        <div class="meta">Срок принятия решения · КДН</div>
+        <div class="big">3 дня</div>
+      </div>
+      <div class="desc">Решение об отобрании ребёнка может быть принято <b style="color:white;">одновременно</b> с решением о признании наличия критериев и показателей СОП (п. 21, ч. 2).</div>
+    </div>
+  </div>
+
+  <!-- Distribution radial -->
+  <div class="panel">
+    <h2>2. Рассылка копий решения об отобрании <span style="font-weight:400; color:var(--ink-muted); font-size:13px;">(п. 21, ч. 3)</span></h2>
+    <p class="sub">Копия вручается родителям, у которых ребёнок отобран; не позднее рабочего дня, следующего за днём вынесения решения, направляется ↓</p>
+
+    <div class="distribute">
+      <div class="dist-side">
+        <div class="dist-target"><span class="role">МВД</span>Территориальный орган внутренних дел по месту жительства родителей</div>
+        <div class="dist-target"><span class="role">Работодатель</span>Организация по месту работы родителей</div>
+        <div class="dist-target"><span class="role">Соц. защита</span>Органы по труду, занятости и соц. защите — если родители не работают или ребёнку назначена пенсия (для прекращения соц. выплат)</div>
+      </div>
+
+      <div class="dist-center">
+        <div class="pre">КДН вручает / направляет</div>
+        <h3>Копия решения об отобрании ребёнка</h3>
+        <span class="pill">≤ 1 раб. день</span>
+      </div>
+
+      <div class="dist-side">
+        <div class="dist-target"><span class="role">Прокуратура</span>Соответствующему прокурору</div>
+        <div class="dist-target"><span class="role">Здравоохранение</span>Государственная организация здравоохранения по месту жительства родителей</div>
+        <div class="dist-target"><span class="role">Образование</span>Отдел образования</div>
+      </div>
+    </div>
+
+    <div class="receipt-strip">
+      <b>Прекращаемые выплаты:</b> пенсии · государственные пособия семьям, воспитывающим детей · единовременные выплаты · материальная помощь · государственная адресная социальная помощь, назначенные на ребёнка (детей).
+    </div>
+  </div>
+
+  <div class="accounting">
+    <div class="icon">22</div>
+    <div>
+      <h3>Учёт детей, признанных в СОП и нуждающимися в государственной защите</h3>
+      <p>Осуществляется <b>отделами образования</b> либо <b>уполномоченными ими организациями</b> в порядке, установленном законодательством о государственной статистике <span style="color:var(--ink-muted);">(п. 22)</span>.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>← <a href="chapter-5.html">Глава 5</a></div>
+  <div><a href="chapter-7.html">Глава 7 · Реализация мероприятий →</a></div>
+</footer>
+
+</body>
+</html>
